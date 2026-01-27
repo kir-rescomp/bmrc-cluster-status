@@ -6,8 +6,8 @@
     {"name": "Job running on HPC", "status": "partial-outage"},
     {"name": "CPU/GPU nodes", "status": "operational"},
     {"name": "HPC Storage", "status": "operational"},
-    {"name": "BMRC OpenOnDemand", "status": "major-outage"}
-
+    {"name": "BMRC OpenOnDemand", "status": "operational"},
+    {"name": "Posit Workbench", "status": "major-outage"}
   ],
 
   "upcoming_maintenance": [
