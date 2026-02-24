@@ -1,13 +1,13 @@
 {
   "last_updated": "2025-12-19T07:47:00Z",
   "services": [
-    {"name": "Login/Head Nodes", "status": "major-outage"},
-    {"name": "Submitting new HPC jobs", "status": "major-outage"},
-    {"name": "Job running on HPC", "status": "partial-outage"},
-    {"name": "CPU/GPU nodes", "status": "operational"},
-    {"name": "HPC Storage", "status": "operational"},
-    {"name": "BMRC OpenOnDemand", "status": "operational"},
-    {"name": "Posit Workbench", "status": "major-outage"}
+    {"name": "Login/Head Nodes", "status": "operational"},
+    {"name": "Submitting new HPC jobs", "status": "maintenance"},
+    {"name": "Job running on HPC", "status": "maintenance"},
+    {"name": "CPU/GPU nodes", "status": "maintenance"},
+    {"name": "HPC Storage", "status": "maintenance"},
+    {"name": "BMRC OpenOnDemand", "status": "maintenance"},
+    {"name": "Posit Workbench", "status": "maintenance"}
   ],
 
   "upcoming_maintenance": [
